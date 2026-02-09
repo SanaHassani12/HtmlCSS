@@ -1,0 +1,27 @@
+body{
+    background-color: rgb(241, 227, 227);
+}
+.name{
+    color: brown;
+}
+.career{
+    color: cornflowerblue;
+}
+.dev{
+    color: darkred;
+}
+.education{
+    background-position: center; 
+}
+.number{
+    color: rgb(rgb(199, 37, 37), rgb(50, 169, 50), rgb(52, 52, 183));
+}
+.education{
+    color: rgb(50, 50, 100);
+}
+.phone{
+    color: rgb(182, 23, 23);
+}
+.email{
+    color: rgb(100, 50, 30);
+}

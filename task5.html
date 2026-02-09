@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: gray;
+        }
+        .header{
+            height: 70rem;
+            width: 50rem;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            padding-right: 20px;
+            border-radius: 20px;
+            border-bottom: 1px solid rgb(207, 182, 182);
+            padding-left: 40px;
+            padding-right: 50px;
+            padding-bottom:50px;
+            flex-wrap: wrap;
+        }
+
+    
+       .image {
+        height: 5rem;
+        width: 5rem;
+        display: flex;
+        border-radius: 1000px;
+        border: 3px solid rgb(86, 75, 75);
+        margin-top: 30px;
+        padding-bottom: 0;
+       }
+
+
+       .sec1 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 20px;
+        border-bottom: 2px solid rgba(128, 128, 128, 0.152);
+        
+       }
+
+       .profile{
+        display: flex;
+        flex-direction: column;
+        padding-left:20px;
+        padding-top: 20px;
+       }
+
+      
+       .name{
+        font-weight: 600;
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        
+       }
+
+
+       .frontend{
+        text-decoration: none;
+        font-size: smaller;
+        margin: 2px 0;
+       }
+        .left{
+        display: flex;
+        align-items: center;
+        gap: 15px; 
+        }
+
+       .location{
+        color: gray;
+        font-size: x-small;
+       }
+
+
+       .icon{
+        margin: 5px;
+        display: flex;
+        flex-direction: row;
+        gap: 10px;
+        margin-top: 50px;
+        justify-content: end;
+       }
+
+
+       .icon1{
+        background-color: rgba(221, 216, 216, 0.184);
+        border-radius: 10px;
+        padding: 10px;
+        border: 1px solid rgba(128, 128, 128, 0.199);
+        height: 15px;
+    }
+
+
+    .icon2{
+        background-color: rgba(221, 216, 216, 0.184);
+        border-radius: 10px;
+        padding: 10px;
+        border: 1px solid rgba(128, 128, 128, 0.199);
+        height: 15px;
+    }
+
+
+    .icon3{
+        background-color: rgba(218, 218, 213, 0.195);
+        height: 15px;
+        border-radius: 10px;
+        padding: 10px;
+        border: 1px solid rgba(128, 128, 128, 0.199);
+    }
+
+    .card{
+            display: flex;
+        }
+
+        .second{
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+            width: 100%;
+        }
+
+        .lefts{
+            flex: 1;
+        }
+        .project{
+            flex: 1;
+        }
+
+        .skills{
+            margin-bottom: 15px;
+        }
+
+        .head{
+            display: flex;
+            justify-content: space-between;
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        .bar{
+            height: 8px;
+            background: #eae6e6;
+            border-radius: 10px;
+            overflow: hidden;
+            width: 100%;
+        }
+
+        .fill{
+            height: 100%;
+            background: linear-gradient(90deg,#2a58c2, #4b439d,#284682fe );
+            border-radius: 10px;
+        }
+
+        .html{width: 95%;}
+        
+        .javascript{width: 85%;}
+        .react{width: 75%;}
+        .ui{width: 70%;}
+
+        .project-card{
+            background: rgba(231, 226, 226, 0.299);
+            padding: 15px;
+            border-radius: 12px;
+            margin-top: 10px;
+            border: 1.5px solid rgba(128, 128, 128, 0.14);
+        }
+        .numbers{
+            color: #0f24e1;
+        }
+        .img-container{
+            width: 50px;
+            height: 50px;
+            border-radius: 5px;
+            background-color: rgb(21, 10, 172);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .website{
+            border-radius: 10px;
+            background-color: rgba(62, 59, 244, 0.942);
+            padding: 5px;
+        }
+        .input{
+            display: flex;
+            gap: 20px;
+        }
+        .message{
+            background-color: rgba(211, 204, 204, 0.325);
+            border-radius: 10px;
+            width: 50%;
+            height: 40px;
+            padding-left: 20px;
+            border:2px solid rgba(211, 204, 204, 0.336) ;
+            font-weight: 600;
+        }
+        .send{
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        .msg{
+            padding: 10px 615px 50px;
+            padding-left: 10px;
+            margin-top: 35px;
+            border-radius: 12px;
+            background-color:rgba(211, 204, 204, 0.325) ;
+            border:2px solid rgba(211, 204, 204, 0.336) ;
+            font-weight: 600;
+        }
+        .button{
+            width: 810px;
+            margin-top: 40px;
+            height: 40px;
+            background:linear-gradient(to right, #0707d9fe, #1e0362fc);
+            border-radius: 10px;
+            color: white;
+        }
+        .message-div{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .container{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+  <div class="container">
+      <header class="header">
+        <div class="sec1">
+            <div class="left">
+                <img class="image"  src="https://images.pexels.com/photos/774091/pexels-photo-774091.jpeg" alt="">
+                <div class="profile">
+                    <h2 class="name">Alex Chen</h2>
+                    <a aria-colspan="frontend" class="frontend" href="frontend developer">Frontend Developer</a>
+                    <span class="location">📍San Francisco, CA</span>
+                </div>
+            </div>
+          
+            <div class="icon">
+            <img class="icon1" src="https://cdn-icons-png.flaticon.com/128/1051/1051326.png" alt="" height="10px">
+            <img class="icon2" src="https://cdn-icons-png.flaticon.com/128/1384/1384046.png" alt="" height="10px">
+            <img class="icon3" src="https://cdn-icons-png.flaticon.com/128/864/864685.png" alt="" height="10px">
+            </div>
+        </div>
+        <hr class="line">
+
+        <div class="second">
+
+        <div class="lefts">
+            <h3> <img src="https://cdn-icons-png.flaticon.com/128/3917/3917233.png" alt="" height="13px "> Technical skills</h3>
+
+            <div class="skills">
+                <div class="head">
+                    <span>html/css</span>
+                    <span class="numbers">95%</span>
+                </div>
+                <div class="bar"><div class="fill html"></div></div>
+            </div>
+
+            <div class="skills">
+                <div class="head">
+                    <span>javascript</span>
+                    <span class="numbers">85%</span>
+                </div>
+                <div class="bar"><div class="fill javascript"></div></div>
+            </div>
+
+            <div class="skills">
+                <div class="head">
+                    <span>react</span>
+                    <span class="numbers">75%</span>
+                </div>
+                <div class="bar"><div class="fill react"></div></div>
+            </div>
+    
+            <div class="skills">
+                <div class="head">
+                    <span>ui</span>
+                    <span class="numbers">70%</span>
+                </div>
+                <div class="bar"><div class="fill ui "></div></div>
+            </div>
+        </div>
+
+        <div class="project">
+            <h3><img src="https://cdn-icons-png.flaticon.com/128/3914/3914461.png" alt="" height="13px"> Recent Project</h3>
+
+            <div class="project-card">
+                <div class="img-container">
+                    <img class="" src="https://cdn-icons-png.flaticon.com/128/12576/12576184.png" alt="" height="20px" width="20px">
+                </div>
+                <h4>E-commerce website</h4>
+                <p>full responsive design with cart functionality</p>
+            </div>
+
+            <div class="project-card">
+                <div class="img-container">
+                    <img class="" src="https://cdn-icons-png.flaticon.com/128/8215/8215216.png" alt="" height="30px" width="30px">
+                </div>
+                <h4>Weather App</h4>
+                <p>Real-time weather with location detection</p>
+            </div>
+
+             <div class="project-card">
+                <div class="img-container">
+                    <img class="" src="https://cdn-icons-png.flaticon.com/128/10784/10784160.png" alt="" height="30px" width="30px">
+                </div>
+                <h4>Memory Game</h4>
+                <p>interactive cars matching game with score tracking</p>
+            </div>
+            </div>
+        </div>
+        <div class="message-div">
+        <img src="https://cdn-icons-png.flaticon.com/128/646/646094.png" alt="" height="17px"> 
+        <h4 class="send">Send Message</h4>
+        </div>
+    <div class="input">
+            <input type="text" name="name" id="" class="message" placeholder="Your Name">
+            <input type="email" name="email" id="" class="message" placeholder="Your Email">
+        </div>
+
+
+        <div>
+            <input type="text" class="msg" name="message" id="" placeholder="Your Message" >
+        </div>
+
+        <button class="button">Send Message</button>
+    </header>
+  </div>
+</body>
+</html>

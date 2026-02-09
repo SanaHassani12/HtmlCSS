@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <section>
+      <h1 style="color: rgba(12, 71, 107, 0.975); text-align: center;">Student Resume</h1>
+      <img
+        src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg"
+        alt=""
+        height="200"
+        width="250"
+      />
+      <h2 style="color: rgb(57, 105, 227); text-align: center;">Personal Information</h2>
+      <p id="name" class="name"><strong>Name:</strong>sana</p>
+      <p>
+        <strong class="email">Email:</strong>
+        <a href="mailto:johndoe@example.com">sanaalihassani1437@outlook.com</a>
+      </p>
+      <p class="phone"><strong>Phone Number: </strong>02372449283</p>
+      <hr />
+    </section>
+
+    <section>
+      <h2 class="career">Career Objective</h2>
+      <p class="dev">To learn, experience, and gain knowledge in web development.</p>
+      <h2 class="education">Education Details</h2>
+      <table border="1">
+        <tr>
+          <th>Qualification</th>
+          <th>Institude</th>
+          <th>Year</th>
+          <th>Percentage</th>
+        </tr>
+        <tr>
+          <td>High School</td>
+          <td>New Sun Beam</td>
+          <td>2024</td>
+          <td>91%</td>
+        </tr>
+        <tr>
+          <td>KB College</td>
+          <td>KB College</td>
+          <td>2026</td>
+          <td>none</td>
+        </tr>
+      </table>
+      <h3>Skills</h3>
+      <ul>
+        <li>HTML</li>
+        <li>Problem Solving</li>
+        <li>Debating</li>
+      </ul>
+      <h3>Hobbies</h3>
+      <ol>
+        <li>Gaming</li>
+        <li>Coding</li>
+        <li>Sleeping</li>
+      </ol>
+      <hr />
+    </section>
+
+    <section>
+      <h3>Student Registration Form</h3>
+      <form action="" method="post">
+        <label for="name">Full Name: </label><br />
+        <input
+          type="text"
+          id="name"
+          name="username"
+          placeholder="Enter your name"
+          required
+          autofocus
+        /><br />
+        <label for="email">Email</label><br />
+        <input
+          type="email"
+          id="email"
+          name="email"
+          value=""
+          placeholder="enter your email"
+          required
+          autofocus
+        /><br />
+        <label for="password">Password</label><br />
+        <input
+          type="password"
+          id="password"
+          name="password"
+          value=""
+          required
+          autofocus
+        /><br />
+        <label for="male">Gender</label><br />
+        <label for="gender">Male </label>
+        <input
+          type="radio"
+          id="gender"
+          name="gender"
+          value="male"
+          required
+          autofocus
+        />
+        <label for="female">Female</label>
+        <input
+          type="radio"
+          id="female"
+          name="gender"
+          value="female"
+          required
+          autofocus
+        />
+        <label for="other">Other</label>
+        <input
+          type="radio"
+          id="other"
+          name="gender"
+          value="other"
+          required
+          autofocus
+        /><br />
+        <label for="Skills">Skills Known: </label><br />
+        <label for="skills">HTML</label>
+        <input type="checkbox" id="skills" name="skills" value="HTML" />
+        <label for="skills">CSS</label>
+        <input type="checkbox" id="skills" name="skills" value="CSS" />
+        <label for="skills">JavaScript</label>
+        <input
+          type="checkbox"
+          id="skills"
+          name="skills"
+          value="JavaScript"
+        /><br />
+        <label for="qualfiacation">Highest Qualification: </label><br />
+        <select name="Qualification" id="select" required>
+          select
+          <option value="" >select</option>
+          <option value="High School">High School</option>
+          <option value="Mid Level Education">Mid Level Education</option>
+          <option value="High Level education">
+            High Level education
+          </option></select
+        ><br />
+        <label for="Birth">Date of Birth: </label><br />
+        <input type="date" value="" name="DOB"/><br />
+        <label for="resume">Upload Resume: </label><br />
+        <input type="file" id="resume" name="File" value=""/><br />
+        <label for="Address:">Address: </label><br />
+        <textarea name="Address" id="Address" rows="5" cols="50"></textarea
+        ><br />
+        <input type="submit" />
+        <input type="reset" />
+        <hr />
+      </form>
+    </section>
+      <h3><strong>Feedback</strong></h3>
+      <p>your Feedback:</p>
+      <form action="" method="get">
+        <textarea
+        name="feedback"
+        id="feedback"
+        rows="5"
+        cols="50"
+        placeholder="enter your feedback..."
+      ></textarea
+      ><br />
+      <button type="submit">Send Feedback</button>
+      </form>
+      <hr />
+    </section>
+
+    <p>
+      <strong>Declaration: </strong> I declare that the above information is
+      true to the best of my knowledge.
+    </p>
+  </body>
+</html>

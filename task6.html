@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing:border-box ;
+        }
+
+        body{
+            background-color: gray;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+        }
+
+        .html{width: 95%;}
+        .javascript{width: 85%;}
+        .react{width: 75%;}
+        .ui{width: 70%;}
+
+        .card{
+            display: flex;
+            background-color: rgb(216, 55, 55);
+            width: 800px;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .second{
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+            width: 100%;
+        }
+        .left{
+            flex: 1;
+        }
+        .project{
+            flex: 1;
+        }
+        .skills{
+            margin-bottom: 15px;
+        }
+        .head{
+            display: flex;
+            justify-content: space-between;
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+        .bar{
+            height: 8px;
+            background: #d9d2d2;
+            border-radius: 10px;
+            overflow: hidden;
+            width: 100%;
+            
+        }
+        .fill{
+            height: 100%;
+            background: linear-gradient(90deg,#0f24e1, #187bbe );
+            border-radius: 10px;
+        }
+        .project-card{
+            background: gray;
+            padding: 15px;
+            border-radius: 12px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="second">
+
+        <div class="left">
+            <h3>technical skills</h3>
+
+            <div class="skills">
+                <div class="head">
+                    <span>html/css</span>
+                    <span>95%</span>
+                </div>
+                <div class="bar"><div class="fill html"></div></div>
+            </div>
+
+            <div class="skills">
+                <div class="head">
+                    <span>javascript</span>
+                    <span>85%</span>
+                </div>
+                <div class="bar"><div class="fill javascript"></div></div>
+            </div>
+
+            <div class="skills">
+                <div class="head">
+                    <span>react</span>
+                    <span>75%</span>
+                </div>
+                <div class="bar"><div class="fill react"></div></div>
+            </div>
+    
+            <div class="skills">
+                <div class="head">
+                    <span>ui</span>
+                    <span>70%</span>
+                </div>
+                <div class="bar"><div class="fill ui "></div></div>
+            </div>
+        </div>
+
+        <div class="project">
+            <h3>Recent Project</h3>
+
+            <div class="project-card">
+                <img src="https://cdn-icons-png.flaticon.com/128/1383/1383676.png" alt="" height="30px" width="30px">
+                <h4>E-commerce website</h4>
+                <p>full responsive design with cart functionality</p>
+            </div>
+
+            <div class="project-card">
+                <img src="https://cdn-icons-png.flaticon.com/128/1383/1383676.png" alt="" height="30px" width="30px">
+                <h4>E-commerce website</h4>
+                <p>full responsive design with cart functionality</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
